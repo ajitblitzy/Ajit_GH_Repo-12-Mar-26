@@ -7,7 +7,7 @@ with status 0.  Importing it writes nothing on any stream.
 import os
 import sys
 
-MESSAGE = "Welcome to Blitzy"
+MESSAGE = "Welcome to Blitzy."
 
 STDOUT_FAILURE = "welcome.py: error: cannot write to standard output"
 
